@@ -53,7 +53,8 @@ class _ProfileTestState extends State<ProfileTest> {
                     height: 450,
                     child: OverflowBox(
                       alignment: const Alignment(0, -0.5),
-                      maxWidth: 402,
+                      minWidth: MediaQuery.of(context).size.width,
+                      maxWidth: MediaQuery.of(context).size.width,
                       maxHeight: 750,
                       child: VideoItem(videoAsset: 'assets/videos/cute_girl.mp4'),
                     ),

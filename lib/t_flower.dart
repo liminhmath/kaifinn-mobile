@@ -17,7 +17,8 @@ class Flowertamplate extends StatelessWidget {
                   height: 350,
                   child: OverflowBox(
                     alignment: const Alignment(0, 0),
-                    maxWidth: 402,
+                    minWidth: MediaQuery.of(context).size.width,
+                    maxWidth: MediaQuery.of(context).size.width,
                     maxHeight: 716,
                     child: VideoItem(
                       videoAsset: 'assets/videos/tm_animal.mp4',

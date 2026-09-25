@@ -19,7 +19,8 @@ class MyCake extends StatelessWidget {
                   height: 600,
                   child: OverflowBox(
                     alignment: const Alignment(0, -0.12),
-                    maxWidth: 402,
+                    minWidth: MediaQuery.of(context).size.width,
+                    maxWidth: MediaQuery.of(context).size.width,
                     maxHeight: 716,
                     child: VideoItem(
                       videoAsset: 'assets/videos/birthday.mp4',

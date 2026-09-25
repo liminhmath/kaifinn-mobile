@@ -18,7 +18,8 @@ class Spidermen extends StatelessWidget {
                   height: 320,
                   child: OverflowBox(
                     alignment: const Alignment(0, -0.6),
-                    maxWidth: 402,
+                    minWidth: MediaQuery.of(context).size.width,
+                    maxWidth: MediaQuery.of(context).size.width,
                     maxHeight: 714,
                     child: VideoItem(videoAsset: 'assets/videos/slay2.mp4'),
                   ),

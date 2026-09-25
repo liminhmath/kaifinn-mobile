@@ -38,7 +38,8 @@ class _StarTamplateState extends State<StarTamplate>
                   height: 550,
                   child: OverflowBox(
                     alignment: const Alignment(0, 0),
-                    maxWidth: 402,
+                    minWidth: MediaQuery.of(context).size.width,
+                    maxWidth: MediaQuery.of(context).size.width,
                     maxHeight: 716,
                     child: VideoItem(
                       videoAsset: 'assets/videos/video_star.mp4',
@@ -48,7 +49,7 @@ class _StarTamplateState extends State<StarTamplate>
               ),
               Image.asset(
                 'assets/images/backgroud.png',
-                width: 402,
+                width: double.infinity,
                 height: 304,
                 fit: BoxFit.cover,
               ),

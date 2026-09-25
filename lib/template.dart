@@ -21,7 +21,8 @@ class Mytemplate extends StatelessWidget {
                   height: 500,
                   child: OverflowBox(
                     alignment: const Alignment(0, -0.5),
-                    maxWidth: 402,
+                    minWidth: MediaQuery.of(context).size.width,
+                    maxWidth: MediaQuery.of(context).size.width,
                     maxHeight: 716,
                     child: VideoItem(
                       videoAsset: 'assets/videos/trip.mp4',

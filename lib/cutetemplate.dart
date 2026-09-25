@@ -18,7 +18,8 @@ class Cutepink extends StatelessWidget {
                   height: 320,
                   child: OverflowBox(
                     alignment: const Alignment(0, 0.2),
-                    maxWidth: 402,
+                    minWidth: MediaQuery.of(context).size.width,
+                    maxWidth: MediaQuery.of(context).size.width,
                     maxHeight: 714,
                     child: VideoItem(videoAsset: 'assets/videos/flower1.mp4'),
                   ),
