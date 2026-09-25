@@ -63,8 +63,6 @@ class _MainFeedScreenState extends State<MainFeedScreen> {
     Tamplatebo(),
     MyCuteTamplate(),
     ButterFly(),
-    Profile(),
-    ProfileTest(),
   ];
   // Build to scroll
   @override
