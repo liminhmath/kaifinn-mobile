@@ -19,7 +19,7 @@ class Tamplatebo extends StatelessWidget {
                   child: OverflowBox(
                     alignment: const Alignment(0, -0.6),
                     minWidth: MediaQuery.of(context).size.width,
-                    maxWidth: 402,
+                    maxWidth: MediaQuery.of(context).size.width,
                     maxHeight: 714,
                     child: VideoItem(videoAsset: 'assets/videos/dance.mp4'),
                   ),
